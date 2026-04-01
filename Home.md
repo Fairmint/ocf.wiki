@@ -416,17 +416,17 @@ AI agents must ensure:
 
 ### Primary Schemas
 
-[File Schemas](https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/): Container schemas for each OCF file type
+[File Schemas](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/files): Container schemas for each OCF file type
 
-[Object Schemas](https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/): Non-transactional objects (Issuer, Stakeholder, StockClass, etc.)
+[Object Schemas](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects): Non-transactional objects (Issuer, Stakeholder, StockClass, etc.)
 
-[Transaction Schemas](https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/transactions/): All transaction types organized by category
+[Transaction Schemas](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects/transactions): All transaction types organized by category
 
-[Type Schemas](https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/): Reusable type definitions (Monetary, Date, Address, etc.)
+[Type Schemas](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types): Reusable type definitions (Monetary, Date, Address, etc.)
 
-[Enum Schemas](https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/): Enumeration definitions
+[Enum Schemas](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/enums): Enumeration definitions
 
-[Primitive Schemas](https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/): Base classes for inheritance
+[Primitive Schemas](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/primitives): Base classes for inheritance
 
 ### Key Type Definitions
 
@@ -444,15 +444,15 @@ AI agents must ensure:
 
 ### Conversion-Related Types
 
-[Conversion Mechanisms](https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/conversion_mechanisms/): Conversion formula types
+[Conversion Mechanisms](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/conversion_mechanisms): Conversion formula types
 
-[Conversion Rights](https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/conversion_rights/): Stock class conversion rights
+[Conversion Rights](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/conversion_rights): Stock class conversion rights
 
-[Conversion Triggers](https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/conversion_triggers/): Conversion trigger types
+[Conversion Triggers](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/conversion_triggers): Conversion trigger types
 
 ### Vesting-Related Types
 
-[Vesting Types](https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/vesting/): Vesting condition and trigger types
+[Vesting Types](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/vesting): Vesting condition and trigger types
 
 ## Sample Files
 
